@@ -33,7 +33,7 @@ Dual showcase for **Itinera** — the Conference Case Study 1 (Team 2) luxury tr
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="24" align="top" /> Structure
 
 ```text
 itinera-showcase/
@@ -51,7 +51,7 @@ itinera-showcase/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%238A2BE2" width="24" align="top" /> Key Features
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%238A2BE2" width="24" align="top" /> Key Features
 
 | Area | Stack | Highlights |
 |------|-------|------------|
@@ -61,7 +61,7 @@ itinera-showcase/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:rocket.svg?color=%238A2BE2" width="24" align="top" /> Quick Start
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%238A2BE2" width="24" align="top" /> Quick Start
 
 ```bash
 # 1. Install
@@ -83,7 +83,7 @@ npm run test
 
 ---
 
-## <img src="https://api.iconify.design/lucide:book-open.svg?color=%238A2BE2" width="24" align="top" /> Documentation
+## <img src="https://api.iconify.design/lucide/book-open.svg?color=%238A2BE2" width="24" align="top" /> Documentation
 
 All showcase docs live in [`docs/`](docs/apidog-portal-audit.md):
 
@@ -94,13 +94,13 @@ All showcase docs live in [`docs/`](docs/apidog-portal-audit.md):
 
 ---
 
-## <img src="https://api.iconify.design/lucide:building-2.svg?color=%238A2BE2" width="24" align="top" /> About Conference
+## <img src="https://api.iconify.design/lucide/building-2.svg?color=%238A2BE2" width="24" align="top" /> About Conference
 
 Conference Case Study 1 — Team 2 dual deliverable: monorepo (Laravel 12, 106 distinct `api/*` routes (213 operations), 17 wiki docs) + showcase (React 19, 213/213 Apidog docs). Deployed as Vercel SPA + Railway monorepo. Timeline **Aug 01 – Aug 21, 2026**.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:users.svg?color=%238A2BE2" width="24" align="top" /> Team
+## <img src="https://api.iconify.design/lucide/users.svg?color=%238A2BE2" width="24" align="top" /> Team
 
 **Ahmed Elsayed** — Project Lead @ Conference Team 2 — [github.com/AhmedTyson](https://github.com/AhmedTyson)
 
@@ -108,6 +108,6 @@ Conference Team 2 — Showcase + Monorepo
 
 ---
 
-## <img src="https://api.iconify.design/lucide:scale.svg?color=%238A2BE2" width="24" align="top" /> License
+## <img src="https://api.iconify.design/lucide/scale.svg?color=%238A2BE2" width="24" align="top" /> License
 
 MIT — Internal Case Study Deliverable, Team 2.
